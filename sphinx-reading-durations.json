@@ -1,0 +1,16 @@
+{
+    "download": 0.298,
+    "examples/convert_model": 0.264,
+    "examples/quick_start": 0.135,
+    "examples/search_download": 0.297,
+    "examples/swe_reconstruction": 0.322,
+    "examples/train_predict": 0.209,
+    "index": 0.016,
+    "installation": 0.021,
+    "paper": 0.024,
+    "predict": 0.119,
+    "search_module": 0.202,
+    "simplify_aoi": 0.097,
+    "train": 0.161,
+    "training_data": 0.03
+}
